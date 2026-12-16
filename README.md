@@ -36,7 +36,7 @@ These are the conclusions documented in the final coursework presentation. The r
 run_project.m             Entry point that sets up the project paths
 de_def.m                  Original MATLAB analysis script
 functions/                Supplied network-analysis functions
-data/A2MB/                Input files for the 22 participants
+data/                     Input-data documentation and atlas labels
 data/Label-Information.xlsx
 docs/                     Recovered assignment
 presentation/             Final presentation used for the coursework
@@ -46,13 +46,19 @@ presentation/             Final presentation used for the coursework
 
 Requirements: **MATLAB**, **Signal Processing Toolbox**, and **Statistics and Machine Learning Toolbox**. The project was developed with MATLAB; the analysis uses `butter`, `filtfilt`, `pca`-derived inputs, `corr` and `partialcorr`.
 
-Open the repository folder in MATLAB and run:
+The participant-level fMRI inputs are not distributed in this repository.
+To reproduce the original analysis, first place the authorized input files in
+`data/A2MB/<participant_id>/`, following [the data specification](data/README.md).
+Then open the repository folder in MATLAB and run:
 
 ```matlab
 run_project
 ```
 
 The script processes the input data and displays the connectivity and network-descriptor figures. The supplied functions are added to the MATLAB path by the entry point.
+
+Without the participant-level inputs, the code and presentation remain available
+for review, while the original analysis cannot be rerun in full.
 
 ## Materials and credits
 

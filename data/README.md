@@ -1,6 +1,7 @@
 # Input data
 
-The dataset contains 22 participant folders under `A2MB/`. The original participant identifiers are retained and are not consecutive.
+The original dataset comprises 22 participant folders under `A2MB/` with nonconsecutive identifiers.
+The participant-level MAT files are not included in this repository. This document describes the inputs needed to run the analysis with authorized data.
 
 Each participant folder contains:
 
@@ -9,4 +10,4 @@ Each participant folder contains:
 
 Each acquisition contains 225 time points. `Label-Information.xlsx` provides the atlas label descriptions.
 
-The input files are preserved from the original course materials. The MATLAB entry point expects this directory structure.
+Place the authorized input files in this directory structure before running the MATLAB entry point. The final presentation documents the results of the original coursework analysis.
