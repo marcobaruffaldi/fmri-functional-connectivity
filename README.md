@@ -28,7 +28,7 @@ The [final presentation](presentation/Imaging_for_Neuroscience_Final.pdf) report
 - Global efficiency showed greater inter-subject variability with Pearson correlation; partial-correlation GE had the lowest observed variability.
 - The reported difference in CPL variability between the two estimators was less pronounced.
 
-These are the conclusions documented in the final coursework presentation. The repository preserves the original analysis script and presentation together.
+The presentation includes the connectivity matrices, comparison plots and references.
 
 ## Repository structure
 
@@ -38,7 +38,7 @@ de_def.m                  Original MATLAB analysis script
 functions/                Supplied network-analysis functions
 data/                     Input-data documentation and atlas labels
 data/Label-Information.xlsx
-docs/                     Recovered assignment
+docs/                     Course assignment
 presentation/             Final presentation used for the coursework
 ```
 
@@ -64,7 +64,7 @@ for review, while the original analysis cannot be rerun in full.
 
 - **Analysis:** `de_def.m`, preserved from the original coursework files.
 - **Presentation:** the final 15-slide PDF used by the group.
-- **Assignment:** the recovered assignment PDF is retained under its original Homework 2 heading; the final presentation identifies the work as Homework 1, Group 2.
+- **Assignment:** the original assignment PDF is retained under its original Homework 2 heading; the final presentation identifies the work as Homework 1, Group 2.
 - **Group:** Marco Baruffaldi, Lorenzo Bazzica, Filippo Lo Giudice, Lorenzo Rostro, Camilla Sabbion.
 - **Network functions:** the original author credits are retained in `charpath.m` and `efficiency_wei.m`.
 
